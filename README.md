@@ -29,3 +29,4 @@ If you want to pull this project down and run it on your local PostgreSQL engine
    ```bash
    psql -U postgres < universe.sql
    ```
+<img width="1400" height="462" alt="image" src="https://github.com/user-attachments/assets/56ccb78d-a55f-47db-a57b-08ffa97d4ae6" />
